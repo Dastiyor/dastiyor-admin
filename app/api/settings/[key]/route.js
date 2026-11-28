@@ -3,7 +3,7 @@ import { withAdmin, readJson, logAction, HttpError } from "@/lib/api";
 import { NextResponse } from "next/server";
 
 // Profile is per admin now (/api/profile), not a shared settings record.
-const ALLOWED_KEYS = ["company", "payment"];
+const ALLOWED_KEYS = ["company", "payment", "subscriptions"];
 
 function checkKey(key) {
   if (!ALLOWED_KEYS.includes(key)) throw new HttpError(400, "Invalid settings key");

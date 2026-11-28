@@ -16,6 +16,7 @@ import { exportCsv } from "@/lib/exportCsv";
 import { fetchAllRows } from "@/lib/listClient";
 import { toast } from "react-toastify";
 import { useConfirm } from "@/components/ui/ConfirmDialog";
+import SubscriptionSalesSwitch from "@/components/partials/admin/SubscriptionSalesSwitch";
 import { useTranslation } from "@/context/LanguageContext";
 import { UserLink, TaskLink } from "@/components/partials/admin/Links";
 import { dateLocale, fmtDate } from "@/components/partials/admin/Detail";
@@ -232,6 +233,7 @@ export default function AdminSubscriptions() {
   return (
     <div>
       <HomeBredCurbs title={t("subscriptions.title")} />
+      <SubscriptionSalesSwitch />
       <Card title={t("subscriptions.cardTitle")} noborder>
         <p className="text-slate-500 dark:text-slate-400 text-sm mb-4">
           {t("subscriptions.description")}
