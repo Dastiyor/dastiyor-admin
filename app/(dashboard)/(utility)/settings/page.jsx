@@ -19,7 +19,7 @@ const Settings = () => {
               </div>
             </div>
             <div className="text-slate-600 dark:text-slate-300 text-sm">
-              Set up your company profile, add your company logo, and more
+              Edit the company name and the contact details shown in the website footer
             </div>
             <Link
               href="/settings/company"
